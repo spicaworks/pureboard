@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 极简几何圆角键帽与字母 P/空格条造型 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M24,30 C24,26.69 26.69,24 30,24 L78,24 C81.31,24 84,26.69 84,30 L84,68 C84,71.31 81.31,74 78,74 L30,74 C26.69,74 24,71.31 24,68 Z" />
+    <path
+        android:fillColor="#FF1B6EF3"
+        android:pathData="M36,36 L48,36 C54.5,36 58.5,39.8 58.5,45.5 C58.5,51.2 54.5,55 48,55 L42.5,55 L42.5,63 L36,63 Z M42.5,41.8 L42.5,49.2 L47.5,49.2 C50.5,49.2 52.2,47.8 52.2,45.5 C52.2,43.2 50.5,41.8 47.5,41.8 Z" />
+    <path
+        android:fillColor="#FF8AB4F8"
+        android:pathData="M62,57 L74,57 L74,63 L62,63 Z" />
+    <path
+        android:fillColor="#FFD2E3FC"
+        android:pathData="M34,79 L74,79 C75.66,79 77,80.34 77,82 C77,83.66 75.66,85 74,85 L34,85 C32.34,85 31,83.66 31,82 C31,80.34 32.34,79 34,79 Z" />
+</vector>

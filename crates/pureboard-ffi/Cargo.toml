@@ -1,0 +1,15 @@
+[package]
+name = "pureboard-ffi"
+version = "0.1.0"
+edition = "2021"
+description = "PureBoard 跨端 FFI/JNI 动态库（导出 Windows C ABI 与 Android JNI 接口）"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+pureboard-core = { path = "../pureboard-core" }
+serde_json = "1"
+
+[target.'cfg(target_os = "android")'.dependencies]
+jni = "0.21"

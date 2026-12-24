@@ -1,0 +1,9 @@
+[package]
+name = "pureboard-ipc"
+version = "0.2.0"
+edition = "2021"
+description = "PureBoard 轻量进程外 Named Pipe IPC 协议与帧编解码（零推理依赖）"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

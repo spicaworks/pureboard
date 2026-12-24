@@ -1,0 +1,7 @@
+LIBRARY pureboard_win_tsf
+EXPORTS
+    DllGetClassObject   PRIVATE
+    DllCanUnloadNow     PRIVATE
+    DllRegisterServer   PRIVATE
+    DllUnregisterServer PRIVATE
+    pureboard_tsf_abi_version

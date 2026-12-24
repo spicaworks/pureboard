@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PureBoard</string>
+    <string name="ime_service_name">PureBoard 极简输入法</string>
+    <string name="subtype_zh_cn">全拼输入（支持简拼与物理符号）</string>
+    <string name="subtype_en_us">英文 QWERTY</string>
+</resources>

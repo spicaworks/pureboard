@@ -1,0 +1,9 @@
+[package]
+name = "pureboard-cli"
+version = "0.1.0"
+edition = "2021"
+description = "PureBoard 端到端命令行评测基准 (--bench) 与交互输入终端 (--repl)"
+
+[dependencies]
+pureboard-core = { path = "../pureboard-core" }
+serde_json = "1"
